@@ -192,7 +192,7 @@
       <td>Formateur</td>
       <td>Créer/modifier un projet</td>
       <td>F</td>
-      <td>Eskander</td>
+      <td></td>
     </tr>
     <tr>
       <td></td>
@@ -213,14 +213,14 @@
       <td>Membre</td>
       <td>Créer un sondage</td>
       <td>F/M</td>
-      <td></td>
+      <td>Eskander</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
       <td>Voir le résultat d'un sondage</td>
       <td>F</td>
-      <td></td>
+      <td>Eskander</td>
     </tr>
     <tr>
       <td></td>
@@ -241,7 +241,7 @@
       <td></td>
       <td>Définit un parcours</td>
       <td>M</td>
-      <td></td>
+      <td>Kilyan Ricardo</td>
     </tr>
     <tr>
       <td></td>
@@ -255,7 +255,7 @@
       <td>Stagiaire</td>
       <td>Consulte son parcours</td>
       <td>F<span></span></td>
-      <td></td>
+      <td>Baptiste</td>
     </tr>
     <tr>
       <td></td>

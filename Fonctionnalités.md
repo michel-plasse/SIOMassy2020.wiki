@@ -22,28 +22,21 @@
       <td>Membre</td>
       <td>S'enregistrer</td>
       <td>M (envoi de email)</td>
-      <td></td>
+      <td>Kenzy Réda</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
       <td>Modifier son profil</td>
       <td>F</td>
-      <td></td>
+      <td>Sandrine</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
       <td>Changer son mot de passe</td>
       <td>M (envoi de email)</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td>« Se rappeler de moi »</td>
-      <td>M (cryptage)</td>
-      <td></td>
+      <td>Edwar</td>
     </tr>
     <tr>
       <td></td>
@@ -57,35 +50,28 @@
       <td></td>
       <td>Lister les canaux</td>
       <td>F</td>
-      <td></td>
+      <td>Shafiqullah Christophe</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
       <td>Gérer un canal (membres, nom ...)</td>
       <td>M</td>
-      <td></td>
+      <td>Yaya</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
-      <td>Poster un message textuel</td>
+      <td>Poster/éditer un message textuel</td>
       <td>M (envoi de mail + afficher canal)</td>
-      <td></td>
+      <td>Shafiqullah Christophe</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
-      <td>Poster une image</td>
+      <td>Poster un fichier</td>
       <td>M (sauvegarde du fichier image)</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td>Editer un message</td>
-      <td>F</td>
-      <td></td>
+      <td>Shafiqullah Christophe</td>
     </tr>
     <tr>
       <td></td>
@@ -99,14 +85,14 @@
       <td>Stagiaire</td>
       <td>Lister mes questionnaires</td>
       <td>F</td>
-      <td></td>
+      <td>Félix</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
       <td>Passer un questionnaire</td>
       <td>M (ajax + voir le résultat)</td>
-      <td></td>
+      <td>Félix</td>
     </tr>
     <tr>
       <td></td>
@@ -120,7 +106,7 @@
       <td></td>
       <td>Créer un questionnaire</td>
       <td>M (inclut créer les questions + ponctuel ou rejouable)</td>
-      <td></td>
+      <td>Baptiste Kilyan</td>
     </tr>
     <tr>
       <td></td>
@@ -128,7 +114,7 @@
       <td>Afficher le résultat d'un questionnaire ponctuel</td>
       <td>M (affichage par question/par stagiaire)<br />
         ou D si ajout d'histogramme</td>
-      <td></td>
+      <td>Baptiste Kilyan</td>
     </tr>
     <tr>
       <td></td>
@@ -142,21 +128,21 @@
       <td>Formateur</td>
       <td>Lister mes évaluations</td>
       <td>F</td>
-      <td></td>
+      <td>Réda</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
       <td>Créer/modifier une évaluation</td>
       <td>F</td>
-      <td></td>
+      <td>Kenzy</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
       <td>Saisir les notes d'une évaluation</td>
       <td>M (ajax)</td>
-      <td></td>
+      <td>Sandrine</td>
     </tr>
     <tr>
       <td></td>
@@ -164,14 +150,14 @@
       <td>Afficher une évaluation passée</td>
       <td>M (affichage par question/par stagiaire)<br />
         ou D si ajout d'histogramme</td>
-      <td></td>
+      <td>Yaya</td>
     </tr>
     <tr>
       <td></td>
       <td>Stagiaire</td>
       <td>Lister mes évaluations</td>
       <td>F</td>
-      <td></td>
+      <td>Edwar</td>
     </tr>
     <tr>
       <td></td>
@@ -185,28 +171,28 @@
       <td>Membre</td>
       <td>Lister les projets d'une promotion</td>
       <td>F</td>
-      <td></td>
+      <td>Ricardo</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
       <td>Lister mes projets</td>
       <td>F</td>
-      <td></td>
+      <td>Maxime</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
       <td>Afficher un projet et ses équipes</td>
       <td>M (page riche)</td>
-      <td></td>
+      <td>Maxime</td>
     </tr>
     <tr>
       <td></td>
       <td>Formateur</td>
       <td>Créer/modifier un projet</td>
       <td>F</td>
-      <td></td>
+      <td>Eskander</td>
     </tr>
     <tr>
       <td></td>

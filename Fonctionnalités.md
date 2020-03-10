@@ -176,7 +176,7 @@
     <tr>
       <td></td>
       <td></td>
-      <td>Lister mes projets</td>
+      <td>Lister mes projets (stagiaire et formateur)</td>
       <td>F</td>
       <td>Maxime</td>
     </tr>
@@ -185,21 +185,21 @@
       <td></td>
       <td>Afficher un projet et ses équipes</td>
       <td>M (page riche)</td>
-      <td>Maxime</td>
+      <td>Mohamed</td>
     </tr>
     <tr>
       <td></td>
       <td>Formateur</td>
       <td>Créer/modifier un projet</td>
-      <td>F</td>
-      <td></td>
+      <td>M</td>
+      <td>Maxime</td>
     </tr>
     <tr>
       <td></td>
       <td>Stagiaire</td>
       <td>Créer une équipe</td>
       <td>M (inclut ajouter/retirer les membres, avec ajax)</td>
-      <td></td>
+      <td>Mohamed</td>
     </tr>
     <tr>
       <td></td>
@@ -231,6 +231,20 @@
     </tr>
     <tr>
       <td>Parcours</td>
+      <td>Membre</td>
+      <td>Liste les parcours</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Administration</td>
+      <td>Définit un parcours</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
       <td>Formateur</td>
       <td>Ajoute/met à jour une ressource</td>
       <td>M (envoi de fichier)</td>
@@ -239,22 +253,22 @@
     <tr>
       <td></td>
       <td></td>
-      <td>Définit un parcours</td>
-      <td>M</td>
+      <td></td>
+      <td></td>
       <td>Kilyan Ricardo</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
-      <td>Liste les parcours</td>
+      <td></td>
       <td>F</td>
       <td></td>
     </tr>
     <tr>
       <td></td>
       <td>Stagiaire</td>
-      <td>Consulte son parcours</td>
-      <td>F<span></span></td>
+      <td>Consulte/modifie son parcours (liste des modules évalués)</td>
+      <td>M<span></span></td>
       <td>Baptiste</td>
     </tr>
     <tr>

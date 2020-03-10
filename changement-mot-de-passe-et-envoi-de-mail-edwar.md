@@ -1,35 +1,19 @@
-en tant qu'utilisateur
+En tant que membre, je peux demander à renouveler mon mot de passe, si bien que je conserve toujours l'accès à la plate-forme.
 
-je dois être connecté avec mes identifiants;
-mes identifiants doivent être reconnus dans la basse de données;
-je dois demander a recevoir l autorisation de modifier mes codes en basse de donnée;
-un code unique et aléatoire doit être généré;
-le code doit être envoyé a l adresse figurant dans la basse de données;
-
-
-je dois pouvoir accéder à ma boite mail;
-je dois recevoir un code unique de vérification;
-je dois saisir le code de vérification dans l interface;
-le code de vérification doit être identique a celui envoyer pour  donner le droit de modifier la basse de données.
-je dois saisir le nouveau mot passe et je dois le confirmer.
-
-le nouveau mot de passe doit être différent de l’ancien mot de passe;
-le mot de passe doit avoir un nombre minimum de caractères,au moins un nombre, au moins une majuscule;
-si le mot de passe est valide il doit être actualisé dans la basse de données.
-un mail doit être envoyé pour confirmer le changement de mot de passe.  
+## Tests d'acceptation
+1. je dois saisir mon adresse email et cliquer sur un bouton de confirmation
+1. si mon adresse est inconnue, j'en suis averti
+1. si elle est reconnue, je reçois un email contenant un lien
+1. Le lien contient un code dépendant du temps
+1. Je dois saisir alors le nouveau mot de passe
+1. je dois resaisir le nouveau mot passe pour le confirmer.
+1. le nouveau mot de passe doit être différent de l’ancien mot de passe
+1. le mot de passe doit avoir un nombre minimum de caractères (8), au moins un nombre, au moins une majuscule
+1. Je reçois un mail me confirmant que le mot de passe a été changé.
+1. Je peux me connecter avec le nouveau mot de passe  
 
 
+## Implémentation
+Le code de vérification doit être identique a celui envoyer pour  donner le droit de modifier la basse de données.
 
 
-
-
-
-
-
-
-
-entrees : 
-
-sorties:
-prerequis:
-effets 👍 

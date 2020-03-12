@@ -1,5 +1,5 @@
 
-*ajouter un membre 
+*1.ajouter un membre 
 * cliquer sur le bouton ajouter
 * ouverture d'une nouvelle page des membres avec une liste déroulante
 * sélectionner un ou plusieurs membres à ajouter dans input type search
@@ -18,4 +18,4 @@
 * notification par mail de la suppression du membre
 
 *3.rechercher des membres dans un canal 
-input type search les membres
+*input type search les membres

@@ -1,5 +1,5 @@
 
-* 1. ajouter un membre (nom, prénom invitation par mail)(utilisateurs)
+*ajouter un membre 
 * cliquer sur le bouton ajouter
 * ouverture d'une nouvelle page des membres avec une liste déroulante
 * sélectionner un ou plusieurs membres à ajouter dans input type search

@@ -1,16 +1,23 @@
-Pré-requis : 
-* Je suis connectée
 
-1) Le formulaire affiche les informations présentes sur mon profil
+1)	Lorsque je clique sur le choix « Modifier profil » sur le menu disponible à l’internaute, l’écran « Modifier Profil » s’affiche
+2)	Le formulaire affiche les informations présentes sur mon profil
   a) L'identifiant 
   b) Le nom
   c) le prénom
   d) l'adresse mail
   e) la photo
-2) Sur la page je peux abandonner à tout moment (bouton "abandon" présent) et retourner sur l'écran Menu
-3) Je peux cliquer à tout moment sur un bouton "valider"
-4) Toutes les informations sont modifiables
-5) Je peux valider uniquement si : 
+  f) est formateur oui/non
+  g) est administration oui/non
+
+     3) L'identifiant Personne n'est pas modifiable.
+
+    4) Sur la page je peux abandonner à tout moment (bouton "abandon" présent) et retourner sur l'écran Menu
+
+    5) Je peux cliquer à tout moment sur un bouton "valider"
+
+    6) Toutes les informations sont modifiables
+
+    7) Je peux valider uniquement si : 
     a) Le "nom" saisie est alimenté
     b) Le "prénom" saisie est alimenté
     c) l'adresse mail est alimentée, 
@@ -20,18 +27,25 @@ Pré-requis :
                   * comporter un @
                   * etc...
     e) je peux supprimer la photo
-    f) si il n'y a pas de photo, je peux en ajouter une
+    f) s’il n'y a pas de photo, je peux en ajouter une
     g) Pour charger une photo, 
                         * un bouton "parcourir" est affiché.
                         * quand je clique sur "parcourir", le navigateur de mon ordinateur s'ouvre pour que je puisse sélectionner l'image que je souhaite
                         * je peux ajouter une photo dont la taille est <= 150 ko
                         * un message d'anomalie s'affiche si je veux charger une photo > 150 ko
                         * une barre de progression s'affiche pendant le chargement de l'image
-6) Quand je clique sur "Valider", l'écran devient non modifiable et je peux confirmer la demande de mise à jour
-7) Je peux cliquer sur annuler et dans ce cas, l'écran redevient modifiable
-8) Je peux confirmer la mise à jour,   
+   h) La présence d'une photo est facultative
 
-Effet : 
-1) La mise à jour de la base est faite
-2) Je peux visualiser un écran de bonne fin comportant le message "Mise à jour effectuée".
+   8) Quand je clique sur "Valider", l'écran devient non modifiable et je peux confirmer la demande de mise à jour
+
+   9) Je peux cliquer sur annuler et dans ce cas, l'écran redevient modifiable
+
+   10) Je peux confirmer la mise à jour,   
+
+   11) Lorsque je confirme la mise à jour, la mise à jour de la base est faite :
+* Si la mise à jour se passe bien, alors l’écran se réaffiche avec les données non modifiables et une fenêtre affichant le message « Mise à jour des données personnelles faites »
+* Si la mise à jour rencontre une difficulté, alors l’écran se réaffiche avec un message « Pb technique rencontrée lors de la mise à jour ».
+
+   12) Lorsque l’utilisateur valide le message affiché après la mise à jour, l’écran « Menu » se présente
+
 

@@ -9,3 +9,4 @@ En tant utilisateur, je dois pouvoir Saisir :
 
 1. Créer une classe InscriptionServlet.java dans le package controller.
 2. Créer une classe Inscription.jsp dans la partie Web pages. 
+3. Création d'une méthode afin ajouter une personne à la base de données

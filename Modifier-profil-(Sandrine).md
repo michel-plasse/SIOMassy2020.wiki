@@ -48,4 +48,7 @@
 
    12) Lorsque l’utilisateur valide le message affiché après la mise à jour, l’écran « Menu » se présente
 
+Diagramme de séquence
+![](D:\BTS\Projet E4\Modification Profil\diagramme de séquence Modifier profil.PNG)
+
 

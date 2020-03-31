@@ -13,6 +13,8 @@
 6) Je clique sur le bouton Valider pour envoyer cette nouvelle évaluation.
 7) Une nouvelle évaluation a été créée.
 
+__________________________________________________________________________
+
 1) En tant qu'étudiant, je clique sur le bouton "Evaluation".
 2) Je suis redirigé vers une nouvelle page.
 3) Sur cette nouvelle page, une liste d'évaluation s'affiche.

@@ -8,12 +8,9 @@ Pour efficacité du IHM, il faut localiser les locations de tous les boutons rel
 **Lister mes questionnaires :**
 1. créer un méthode qui référencer le type de compte, stagiaire ou formateur
     * créer un column, "role_personne" dans le table "personne" pour vérifier le type de compte
-
 2. créer un classe "montreQuestionnairesServlet.java"
-
 3. implémenter des méthodes qui referencer les données dans le "Questionnaire" table du agriotes2020 dans "montreQuestionnairesServlet.java"
     * créer cette table si il n'y a pas deja crée
-
 4. créer un JSP "montreQuestionnaires.jsp"
 
 

@@ -1,4 +1,4 @@
-Tests d'acceptation :
+# Tests d'acceptation :
 1. les projets sont listés en trois blocs : ceux en cours, ceux à venir et ceux passés.
 2. Chaque bloc affiche pour chaque projet : nom, date de début et date de fin, nom du formateur ayant créé le projet
 3. Un clic sur un projet affiche la page de détail de ce projet

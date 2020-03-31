@@ -1,4 +1,3 @@
-Projets 2020
 Tests d'acceptation :
 1. les projets sont listés en trois blocs : ceux en cours, ceux à venir et ceux passés.
 2. Chaque bloc affiche pour chaque projet : nom, date de début et date de fin, nom du formateur ayant créé le projet

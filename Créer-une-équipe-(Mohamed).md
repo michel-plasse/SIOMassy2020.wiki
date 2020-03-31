@@ -1,1 +1,1 @@
-Créer une équipe
+En tant que stagiaire je peux créer une équipe.

@@ -2,7 +2,7 @@
 En tant que membre, je peux demander à voir tous mes questionnaires déjà fait et passer des nouvelles questionnaires. En tant que formateur, je peux demander à voir tous les questionnaires fait par des stagiaires.
 
 **Note :**
-    * pour efficacité du IHM, il faut localiser les locations de tous les boutons relative a la sujet "Questionnaire" sur le meme page.  In effet, ça veut dire que "Créer une Evaluation" et "Lister les Evaluations" sont sur le même page pour un Formateur.  En place de "Créer une Evaluation", les stagiaires ont "Passer un Questionnaire"
+Pour efficacité du IHM, il faut localiser les locations de tous les boutons relative a la sujet "Questionnaire" sur le meme page.  In effet, ça veut dire que "Créer une Evaluation" et "Lister les Evaluations" sont sur le même page pour un Formateur.  En place de "Créer une Evaluation", les stagiaires ont "Passer un Questionnaire"
     * Il faut consolider les mots cles: "Evaluation" vs "Questionnaire"
 
 **Lister mes questionnaires :**

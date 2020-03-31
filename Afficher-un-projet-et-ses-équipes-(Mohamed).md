@@ -1,1 +1,1 @@
-Afficher un projet
+Je peux afficher un projet et les équipes affectés à ce projet.

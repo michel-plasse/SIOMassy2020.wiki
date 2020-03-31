@@ -17,6 +17,6 @@
 2) Je suis redirigé vers une nouvelle page.
 3) Sur cette nouvelle page, une liste d'évaluation s'affiche.
 4) Je clique sur l'évaluation désirée. 
-5) Une question s'affiche sur une nouvelle page avec un champs de texte.
-6) Je rentre ma réponse dans le champs de texte. 
+5) Une question s'affiche sur une nouvelle page avec plusieurs réponses cliquables possibles.
+6) Je clique sur la réponse qui me semble bonne. 
 7) Un message s'affiche me disant si la réponse est bonne ou non.

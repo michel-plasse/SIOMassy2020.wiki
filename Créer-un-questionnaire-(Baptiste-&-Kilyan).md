@@ -12,7 +12,7 @@
 1. Second champs de texte, la réponse qui sera invisible pour l'étudiant.
 1. Il est possible d'avoir plusieurs bonnes réponses à la question.
 1. Le type de question peut être différent, je définis ce type lors de la création de la question.
-1. Je clique sur le bouton Valider pour envoyer cette nouvelle évaluation.
+1. Je clique sur le bouton Valider pour envoyer cette nouvelle question.
 1. Une nouvelle évaluation a été créée.
 
 __________________________________________________________________________

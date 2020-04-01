@@ -5,7 +5,7 @@
 
 ### Test d'acceptation : 
 
-1. En tant que formateur, je clique sur le bouton "Créer une Evaluation".
+1. En tant que formateur, je clique sur le bouton "Créer un Questionnaire".
 1. Je suis redirigé vers une nouvelle page. 
 1. Sur Cette nouvelle Page, je remplis 2 champs de texte. 
 1. Premier champs de texte, la question que nous voulons poser.
@@ -17,10 +17,10 @@
 
 __________________________________________________________________________
 
-1. En tant qu'étudiant, je clique sur le bouton "Evaluation".
+1. En tant qu'étudiant, je clique sur le bouton "Questionnaire".
 1. Je suis redirigé vers une nouvelle page.
-1. Sur cette nouvelle page, une liste d'évaluation s'affiche.
-1. Je clique sur l'évaluation désirée. 
+1. Sur cette nouvelle page, une liste de question s'affiche.
+1. Je clique sur la question désirée. 
 1. Une question s'affiche sur une nouvelle page avec plusieurs réponses cliquables possibles.
 1. Je clique sur la réponse qui me semble bonne. 
 1. Un message s'affiche me disant si la réponse est bonne ou non.

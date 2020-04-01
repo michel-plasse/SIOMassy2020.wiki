@@ -14,15 +14,18 @@ En tant utilisateur, je dois pouvoir Saisir :
 
 ******************************Tests d'acceptation***************************
 
-Pour s'inscrire, je dois entrer mon nom, prénom, email et mot de passe et 
+Pour s'inscrire, je dois entrer mon nom, prénom, email ,mot de passe et une confirmation de mot de passe puis  
 cliquer sur un bouton de s'inscrire:
 
 1. Si l'un des champs est vide, je suis averti.
-2. Si mon adresse mail est inconnue, je reçois un mail de confirmation
-3. Si elle est reconnue, je suis averti que cette adresse existe déjà.
-4. Si elle est invalide, il m'est demandé de choisir une autre adresse.
-5. Je dois saisir alors le nouveau mot de passe
-6. Je dois choisir un nouveau mot passe (pour l'instant pas de contraintes).
+2. Concernant l'adresse mail:
+       * Si mon adresse mail est inconnue dans la bd, je reçois un mail confirmant l'inscription
+       * Si l'adresse mail est déjà connue dans la bd, je suis averti que cette adresse existe déjà.
+       * Si l'adresse est invalide, il m'est demandé de choisir une autre adresse.
+
+3. Concernant le mot de passe, 
+       * Je dois choisir un mot de passe avec des contraintes de choix (exemple au moins 8 caractères ...).
+       * Pour la confirmation de mot de passe, il faudrait que le mot de passe saisit en confirmation soit identique au mot de passe choisit et valide précédemment.
 
 ********************************Implémentation******************************
 

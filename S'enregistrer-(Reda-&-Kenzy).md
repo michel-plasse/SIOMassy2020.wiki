@@ -27,9 +27,28 @@ cliquer sur un bouton de s'inscrire:
        * Je dois choisir un mot de passe avec des contraintes de choix (exemple au moins 8 caractères ...).
        * Pour la confirmation de mot de passe, il faudrait que le mot de passe saisit en confirmation soit identique au mot de passe choisit et valide précédemment.
 
-********************************Implémentation******************************
+
+***
+
+
+
+## Diagramme de séquence d’inscription 
+
+Le diagramme représenté dans la figure ci-après  décrit les scénarios possibles lors d’une inscription d’un visiteur.
+
+![](https://imagizer.imageshack.com/img924/442/xpcv7l.jpg)
+
+En effet : Le visiteur demande l’accès à l’interface inscription, la requête est renvoyée au  contrôleur , la réponse du contrôleur est le lien de l’interface inscription, le visiteur reçoit le formulaire d’inscription et le remplis, le contrôleur vérifie les types des données, si ils ne sont pas valides ou le mail est déjà existant dans la base de données, un message d’erreur lui sera affiché au niveau de la vue sinon, le contrôleur récupère les données saisies et crée l’objet Personne et il l’envoi au modèle, ce dernier le renvoi à la base de données. Les informations de la personne créée sont enregistrées dans la base de données , le contrôleur envoi un mail de confirmation au nouvel inscrit et la vue affiche un message de confirmation de l’inscription.
+
+
+
+
+
 
 ********************************Commentaire Mr Plasse***********************
 
 se: Réda et Kenzy, s'enregistrer est bizarre, ça mélange s'enregistrer et renouveler son mot de passe. Mettez la conception après, avec le diagramme de séquence. "En tant qu'utilisateur, je peux m'enregistrer, si bien que je pourrai accéder aux services de l'application". Tests d'acceptation : "je dois saisir etc." est le 1er. Il y manque le mot de passe confirmé (on demande toujours de le saisir 2 fois). Pour le 4e (si elle est invalide ...), que veut dire "invalide" ? Donnez les contraintes sur le mot de passe (renvoyez simplement à celle sur "renouveler mon mot de passe", mais tenez-en compte dans votre code.
 Au passage, nous voyons là que des fonctionnalités ont parfois des éléments en commun. En l'occurrence, les règles qui font qu'un mot de passe est valable devraient être mises en commun. Où ? On peut ajouter une méthode "boolean estValide()" dans la classe Personne, et vos deux codes (inscription + changement de mot de passe) y feront appel.
+
+
+

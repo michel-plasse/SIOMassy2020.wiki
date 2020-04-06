@@ -1,4 +1,4 @@
-Pré-requis : être connecté avec un profil "Stagiaire" (c'est à dire non formateur, et non administrateur".
+Pré-requis : être connecté. 
 1)	Lorsque je clique sur le choix « Modifier profil » sur le menu disponible à l’internaute, l’écran « Modifier Profil » s’affiche.
 2)	Le formulaire affiche les informations présentes sur mon profil
   a) L'identifiant 
@@ -6,7 +6,7 @@ Pré-requis : être connecté avec un profil "Stagiaire" (c'est à dire non form
   c) le prénom
   d) l'adresse mail
   e) la photo
-  f) un libellé indiquant le profil de l'utilisateur parmis 3 valeurs possibles ("est formateur" si boolean "est-Formateur = 1; "est administratif" si le boolean "est administration" est égal à 1. Si les deux booleans sont à zéro alors le libéllé "Stagiaire est affiché".
+  f) un libellé indiquant le profil de l'utilisateur parmi 3 valeurs possibles ("est formateur" si boolean "est-Formateur = 1; "est administratif" si le boolean "est administration" est égal à 1. Si les deux booleans sont à zéro alors le libellé "Stagiaire est affiché".
   
      3) Les informations Identifiant Personne, "est formateur", "est administration" ne sont pas modifiables.
 

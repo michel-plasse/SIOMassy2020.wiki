@@ -1,15 +1,14 @@
-
-1)	Lorsque je clique sur le choix « Modifier profil » sur le menu disponible à l’internaute, l’écran « Modifier Profil » s’affiche
+Pré-requis : être connecté avec un profil "Stagiaire" (c'est à dire non formateur, et non administrateur".
+1)	Lorsque je clique sur le choix « Modifier profil » sur le menu disponible à l’internaute, l’écran « Modifier Profil » s’affiche.
 2)	Le formulaire affiche les informations présentes sur mon profil
   a) L'identifiant 
   b) Le nom
   c) le prénom
   d) l'adresse mail
   e) la photo
-  f) est formateur oui/non
-  g) est administration oui/non
-
-     3) L'identifiant Personne n'est pas modifiable.
+  f) un libellé indiquant le profil de l'utilisateur parmis 3 valeurs possibles ("est formateur" si boolean "est-Formateur = 1; "est administratif" si le boolean "est administration" est égal à 1. Si les deux booleans sont à zéro alors le libéllé "Stagiaire est affiché".
+  
+     3) Les informations Identifiant Personne, "est formateur", "est administration" ne sont pas modifiables.
 
     4) Sur la page je peux abandonner à tout moment (bouton "abandon" présent) et retourner sur l'écran Menu
 
@@ -48,7 +47,5 @@
 
    12) Lorsque l’utilisateur valide le message affiché après la mise à jour, l’écran « Menu » se présente
 
-Diagramme de séquence
-![](D:\BTS\Projet E4\Modification Profil\diagramme de séquence Modifier profil.PNG)
 
 

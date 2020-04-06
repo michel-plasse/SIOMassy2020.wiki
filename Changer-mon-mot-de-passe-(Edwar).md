@@ -1,4 +1,4 @@
-![](file:///C:/Users/aline/Downloads/changement%20mdp%20Diagram-Page-2.html)
+
 En tant que membre, je peux demander à renouveler mon mot de passe, si bien que je conserve toujours l'accès à la plate-forme.
 
 ## Tests d'acceptation
@@ -18,3 +18,4 @@ En tant que membre, je peux demander à renouveler mon mot de passe, si bien que
 Le code de vérification doit être identique a celui envoyer pour  donner le droit de modifier la basse de données.
 
 
+(![image](https://user-images.githubusercontent.com/57434173/78605128-48629a00-785b-11ea-8c04-3451ee499740.png))

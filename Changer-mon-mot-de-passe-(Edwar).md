@@ -1,3 +1,4 @@
+![](file:///C:/Users/aline/Downloads/changement%20mdp%20Diagram-Page-2.html)
 En tant que membre, je peux demander à renouveler mon mot de passe, si bien que je conserve toujours l'accès à la plate-forme.
 
 ## Tests d'acceptation

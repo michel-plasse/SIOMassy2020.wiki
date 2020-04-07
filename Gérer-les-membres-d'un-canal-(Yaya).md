@@ -5,6 +5,8 @@
 1. cette zone dispose d'une suggestion de saisie affichant les 10 premiers membres dont le nom ou le prénom contient ma saisie.
 
 
+**Diagramme de séquence avec PlantUml**
+
 @startuml
 actor navigateur
 

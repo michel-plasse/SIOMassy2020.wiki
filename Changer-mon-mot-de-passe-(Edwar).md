@@ -17,5 +17,5 @@ En tant que membre, je peux demander à renouveler mon mot de passe, si bien que
 ## Implémentation
 Le code de vérification doit être identique a celui envoyer pour  donner le droit de modifier la basse de données.
 
-
+![Diagramme plantuml/plantuml](http://www.plantuml.com/plantuml/png/ZP9FJlCm4CNtFiLSuFlOTu4gAEggKAce-o6Uba7sEFXFn9Ku1nV3IKsJM2X2YcJPy_nctYzUXuW-9cjKcrTkk4M9y8WTdp5IyhFZOwBP_jv9zCx)
 (![image](https://user-images.githubusercontent.com/57434173/78605128-48629a00-785b-11ea-8c04-3451ee499740.png))

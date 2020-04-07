@@ -26,3 +26,5 @@ Controleur -> Dao: CanalDao dao = ...;\ndao.ajouterMembre(idCanal, idMembre);
 Controleur -> Navigateur: redirect vers membresCanal?idCanal=...
 @enduml
 </pre>
+
+![](http://www.plantuml.com/plantuml/png/bP9VJeH03CRVvnHzX6Jb06n6TxCQO-8V4pS-yJ92tSmACwGKxkGvl9WTO8DWDFe0dMdxDT_yqat3XhYjIbLBjBcjZMEuDvqz6CQMPkdd5a4fhU7MDem49JPGOVL24hLMamhEpc7d7PClvPR2zTN-rBWppfGNjkYZJf94JOrBMVVnJlRL8epjW8ujqa9nQNmAVLrEKCYdGUQkCnTiJWOp5uh90VbkI4NZs7WnK9wPpkmcnwPMaWt5wP4fb04355yeH3MXyzKAv1UhdjNswDi0gtLZr--e7X-Uzc06pU1pstl8dEamFv5OoM6e_WiVmyqe0__sPuo1sinHzCr5l9vFcs4YB2nXpj0XDJ_lmGPT8Olu2G00)

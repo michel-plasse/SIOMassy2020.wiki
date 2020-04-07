@@ -24,3 +24,6 @@ __________________________________________________________________________
 1. Une question s'affiche sur une nouvelle page avec plusieurs réponses cliquables possibles.
 1. Je clique sur la réponse qui me semble bonne. 
 1. Un message s'affiche me disant si la réponse est bonne ou non.
+
+
+![](https://github.com/michel-plasse/SIOMassy2020/blob/baptiste/doc/DiagrammeSequenceQuestionnaire.png)

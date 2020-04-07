@@ -7,3 +7,4 @@
 5. La date et l'heure du sondage sont ceux enregistrés aux moment ou j'ai validé le récapitulatif de mes réponses
 6. Mes réponses sont ajoutés à la liste des sondages
 # Diagramme de séquence:
+http://www.plantuml.com/plantuml/png/XL2nJWCn3Dtp5Hxl1if-25G940iK911JbwWnA2Xddnm7Ved_uCTmJXL7EhI35UUzv_SihxDwqJ8cDzaRTt7ofB3nd_7TAnPfuDU2pV-QIONJeUo1myztGkSM6pYx-gSUuExs1Su34w7SOzwmOdOBNzMMDK2hM7taoHbUwSLwW3UMiIGV1OyaFZq-duhSxpt0JDvuXc1r2OHVVr3NNsofugj86KKxgaJlzhC7gKr0kxHWY88xZKmdxZGdRAbJBjP0ifeXi9j3i348MFjIlNgtHWfbJBy0

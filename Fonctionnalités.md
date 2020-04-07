@@ -46,7 +46,7 @@
       <td></td>
     </tr>
     <tr>
-      <td>Comme framateam</td>
+      <td>Chat</td>
       <td></td>
       <td>Lister les canaux</td>
       <td>F</td>
@@ -62,15 +62,15 @@
     <tr>
       <td></td>
       <td></td>
-      <td>Poster/éditer un message textuel</td>
-      <td>M (envoi de mail + afficher canal)</td>
+      <td>Afficher le fil d'un canal</td>
+      <td>M (sauvegarde du fichier image)</td>
       <td>Shafiqullah Christophe</td>
     </tr>
     <tr>
       <td></td>
       <td></td>
-      <td>Poster un fichier</td>
-      <td>M (sauvegarde du fichier image)</td>
+      <td>Poster/éditer un message textuel</td>
+      <td>M (envoi de mail + afficher canal)</td>
       <td>Shafiqullah Christophe</td>
     </tr>
     <tr>

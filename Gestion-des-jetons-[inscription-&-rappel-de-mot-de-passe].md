@@ -1,4 +1,4 @@
-# Gestion des jetons (inscription + rappel de mot de passe)
+# Gestion des jetons (inscription & rappel de mot de passe)
 
 On utilise un jeton pour être sûr de l'identité de l'utilisateur : l'application génère un jeton, le stocke dans le tableau personne, envoie un mail avec ce jeton. L'utilisateur reçoit alors un lien avec ce jeton, si bien que l'action visée (inscription ou rappel de mot de passe) ne peut être effectuée que par l'utilisateur ayant aççès à la boite email associée.
 

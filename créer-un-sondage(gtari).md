@@ -6,4 +6,5 @@
 4. Je ne peux répondre aux sondages qu'une fois et une fois validé il n'est plus modifiable
 5. La date et l'heure du sondage sont ceux enregistrés aux moment ou j'ai validé le récapitulatif de mes réponses
 6. Mes réponses sont ajoutés à la liste des sondages
-# Diagramme de séquence:
+
+

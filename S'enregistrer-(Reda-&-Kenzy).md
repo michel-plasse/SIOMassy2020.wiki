@@ -36,7 +36,7 @@ cliquer sur un bouton de s'inscrire:
 
 Le diagramme représenté dans la figure ci-après  décrit les scénarios possibles lors d’une inscription d’un visiteur.
 
-![](https://imagizer.imageshack.com/img924/442/xpcv7l.jpg)
+![](https://github.com/michel-plasse/SIOMassy2020/blob/reda/doc/sd_inscription.png)
 
 En effet : Le visiteur demande l’accès à l’interface inscription, la requête est renvoyée au  contrôleur , la réponse du contrôleur est le lien de l’interface inscription, le visiteur reçoit le formulaire d’inscription et le remplis, le contrôleur vérifie les types des données, si ils ne sont pas valides ou le mail est déjà existant dans la base de données, un message d’erreur lui sera affiché au niveau de la vue sinon, le contrôleur récupère les données saisies et crée l’objet Personne et il l’envoi au modèle, ce dernier le renvoi à la base de données. Les informations de la personne créée sont enregistrées dans la base de données , le contrôleur envoi un mail de confirmation au nouvel inscrit et la vue affiche un message de confirmation de l’inscription.
 

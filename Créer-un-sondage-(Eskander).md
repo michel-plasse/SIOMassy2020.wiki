@@ -7,11 +7,12 @@ En tant que membre, je peux créer un sondage, si bien que je peux faire le poin
 1. Je peux ajouter un membre à sonder par suggestion de saisie sur son prénom ou son nom.
 1. Je peux ajouter tous les membres d'une session de formation, à choisir dans une liste déroulante.
 1. La liste déroulante contient les sessions actuellement en cours.
+1. Une fois créé, le sondage apparait dans la liste de mes sondages.
 
 ## Diagramme de séquence
 
 ***
-# Voir un sondage
+# Lister mes sondages
 En tant que membre, je peux lister mes sondages, si bien que j'ai une sorte de tableau de bord.
 ## Tests d'acceptation
 1. La liste affiche pour chaque sondage la question, la date, le nombre de réponses, le nombre de réponse attendues, et le résultat moyen.

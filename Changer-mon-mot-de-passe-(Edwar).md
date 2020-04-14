@@ -22,7 +22,7 @@ Le code de vérification doit être identique a celui envoyer pour  donner le dr
 
 
 ![rappel-mdp-sequence](https://user-images.githubusercontent.com/57434173/78670748-881e9580-78de-11ea-8846-878284028b60.png)
-
+<pre>
 ## Description textuelle
 @startuml
 participant Navigateur
@@ -53,3 +53,4 @@ Controleur -> SMTP: mail "mot de passe changé"
 Controleur -> Vue: message.jsp
 Vue -> Navigateur: mot de passe changé
 @enduml
+</pre>

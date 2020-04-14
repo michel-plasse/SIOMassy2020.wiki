@@ -8,7 +8,7 @@ En tant que formateur je peux afficher un projet et ses équipes, si bien que j'
 1. Le créateur de chaque équipe est en gras.
 
 ## Diagramme de séquence
-
+![Diagrammes de séquence](https://raw.githubusercontent.com/michel-plasse/SIOMassy2020/master/doc/afficher-projet-sequence.png)
 <pre>
 ## Description textuelle
 @startuml

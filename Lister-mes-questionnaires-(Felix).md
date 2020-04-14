@@ -15,42 +15,22 @@ participant Navigateur
 participant JavaScript
 participant Vue
 
-== Afficher l'IHM ==
-Navigateur -> Controleur: GET /chat
-Controleur -> Dao: CanalDao dao = ..;\nList<Canal> canaux = dao.getAll();
-Controleur -> Vue: chat.jsp
-Vue -> Navigateur: à gauche, les canaux\nà droite, message d'accueil
+== Lister mes Questionnaires ==
+Navigateur -> Controleur: GET questionnaires?idFormateur=...
+Controleur -> Controleur: vèrifier idFormateur entier
+Controleur -> Dao: QuestionnaireDao dao = ...; Questionnaire questionnaire = dao.getByFormateur(idFormateur);
+Controleur -> Vue: questionnaireFormateur.jsp
+Vue -> Navigateur: questionnaire
 
-== Afficher un canal ==
-Navigateur -> JavaScript: clic sur un canal
-JavaScript -> Navigateur: setCanal()
-JavaScript -> Controleur: GET /canal?idCanal=...
-Controleur -> Controleur: vérifie idCanal est correct
-Controleur -> Dao: CanalDao dao = ...;List<Message> messages =\ndao.getMessages(idCanal);
-Controleur -> Vue: canal.jsp
-Vue -> JavaScript: JSON
-JavaScript -> Navigateur: rend le JSON
 
-== Créer un canal ===
-Navigateur -> Controleur: GET /creerCanal
-Controleur -> Vue: creationCanal.jsp
-Vue -> Navigateur: formulaire vierge
-Navigateur -> Controleur: POST /creerCanal
-Controleur -> Controleur: vérifie saisie
-Controleur -> Dao: Canal canal = new ...;\nCanalDao dao = ...;\ndao.insert(canal);
-Dao -> SGBD: INSERT ...
-SGBD -> Dao: SELECT * FROM ...
-Model -> Controleur: List<Canal> canaux = new ArrayList<Canal>();
-Controleur -> Vue: canaux.jsp
-Vue -> Navigateur: List canaux
-Navigateur -> Vue: Selection Canal
-Vue -> Controleur: formulaireMessage.jsp
-Controleur -> Dao: Message message = new ...;\nMessageDao dao = ...;\ndao.insert(message);
-Dao -> SGBD: INSERT ...
-SGBD -> Dao: SELECT * FROM ...
-Model -> Controleur: List<Message> messages = new ArrayList<Message>();
-Controleur -> Vue: message.jsp
-Vue -> Navigateur: List message
+== Afficher un questionnaire ==
+
+JavaScript -> Navigateur: questionnaire mis en exergue
+JavaScript -> Controleur: GET questionnaire?idQuestionnaire
+Controleur -> Dao: QuestionnaireDao dao = ...; Questionnaire questionnaire = dao.getById(idQuestionnaire);
+Controleur -> JavaScript: questionnaire en JSON
+JavaScript -> Navigateur: affiche le questionnaire à droite
+
 @enduml
 </pre>
 

@@ -14,17 +14,23 @@ participant Vue
 == Lister les membres ==
 Navigateur -> Controleur: GET membresCanal?idCanal=...
 Controleur -> Controleur: vérifie idCanal entier
-Controleur -> Dao: CanalDao dao = ...;\nList<Personne> membres =\n dao.getMembres(idCanal)
+Controleur -> Dao: CanalDao dao = ...;\nList membres =\n dao.getMembres(idCanal)
 Controleur -> Vue: membresCanal.jsp
 Vue -> Navigateur: liste des membres (prenom, nom)
 
 
 == Ajouter un membre ==
-Navigateur -> Controleur: POST ajouterMembreACanal\navec idCanal, idMembre
+Navigateur -> Controleur: POST ajouterMembreCanal\navec idCanal, idMembre
 Controleur -> Controleur: vérifie idCanal et IdMembre ok
 Controleur -> Dao: CanalDao dao = ...;\ndao.ajouterMembre(idCanal, idMembre);
+Controleur -> Navigateur: redirect vers membresCanal?idCanal=...
+
+== Supprimer un membre ==
+Navigateur -> Controleur: POST supprimerMembreCanal\navec idCanal, idMembre
+Controleur -> Controleur: vérifie idCanal et idMembre ok
+Controleur -> Dao: CanalDao dao = ...;\ndao.supprimerMembre(idCanal, idMembre);
 Controleur -> Navigateur: redirect vers membresCanal?idCanal=...
 @enduml
 </pre>
 
-![](http://www.plantuml.com/plantuml/png/bP9VJeH03CRVvnHzX6Jb06n6TxCQO-8V4pS-yJ92tSmACwGKxkGvl9WTO8DWDFe0dMdxDT_yqat3XhYjIbLBjBcjZMEuDvqz6CQMPkdd5a4fhU7MDem49JPGOVL24hLMamhEpc7d7PClvPR2zTN-rBWppfGNjkYZJf94JOrBMVVnJlRL8epjW8ujqa9nQNmAVLrEKCYdGUQkCnTiJWOp5uh90VbkI4NZs7WnK9wPpkmcnwPMaWt5wP4fb04355yeH3MXyzKAv1UhdjNswDi0gtLZr--e7X-Uzc06pU1pstl8dEamFv5OoM6e_WiVmyqe0__sPuo1sinHzCr5l9vFcs4YB2nXpj0XDJ_lmGPT8Olu2G00)
+![](http://www.plantuml.com/plantuml/png/jP9DJiCm48NtFiKiMwda0Aa2HGKX97wGMh7gnYH3vHB_Q6pdJfo3Ys4dheABG1IfYsIScNbFpv-oi8wJyx9b9bHH2yELWmVUYIrtw2bhFti4ngeAxeHrID2Y1OdoXKAjAZQguEmSbbevqctuAk7cUhrVN7B5smlHzBKgYeADYuUoxkETnAj0IEk0oWca0yKLroNqyt229ZmL1D_vHiMOOy2DYiDYY-v-Q4sIxJGtZDSiixZ5pXeMkd4uNhA4DcA0vWk5YI5KMiuWlAQiPtMvqpx2yYfj_OxgwN6r1ZveXfnzX8tY7TPx4BDm68P7qNDmcsIWt_vCCKBB0as-fPZESxUC4c4Z26i77PBz-JU8h5RU61BoI5esgKx0I_oJLufqOc8BL8sNxIS0)

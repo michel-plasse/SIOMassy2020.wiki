@@ -1,10 +1,9 @@
 > # Tests d'acceptation :
 1. Uniquement les utilisateurs peuvent répondre a ce sondage
 2. Donner une note d’appréciation entre 0 et 3 sur une liste de questions liés à l'applications
-3. Dès qu'une réponse est validé je passe à la question suivante sachant que je peut revenir aux questions précédentes pour 
-   changer ma réponse autant de fois que je veux du moment que j'ai pas encore validé le récapitulatif de mes réponses
-4. Je ne peux répondre aux sondages qu'une fois et une fois validé il n'est plus modifiable
-5. La date et l'heure du sondage sont ceux enregistrés aux moment ou j'ai validé le récapitulatif de mes réponses
+3. je peux changer ma réponse autant de fois que je veux du moment que j'ai pas encore cliqué sur valider.
+4. Je ne peux répondre aux sondages qu'une fois
+5. La date et l'heure du sondage sont ceux enregistrés aux moment ou j'ai valider.
 6. Mes réponses sont ajoutés à la liste des sondages
 
 

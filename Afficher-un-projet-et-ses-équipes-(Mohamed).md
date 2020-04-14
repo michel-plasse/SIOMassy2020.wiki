@@ -7,3 +7,18 @@ En tant que formateur je peux afficher un projet et ses équipes, si bien que j'
 1. Chaque équipe liste ses membres avec prénom et nom.
 1. Le créateur de chaque équipe est en gras.
 
+## Diagramme de séquence
+
+<pre>
+## Description textuelle
+@startuml
+participant Navigateur
+participant Vue
+
+Navigateur -> Controleur: GET /projet?idProjet=12
+Controleur -> Dao: ProjetDao dao = ...\nList<Projet> projets = dao.getById(idProjet);
+Controleur -> Vue: projet.jsp
+Vue -> Navigateur: détail du projet
+
+@enduml
+</pre>

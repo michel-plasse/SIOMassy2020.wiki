@@ -4,4 +4,6 @@ En tant que formateur je peux afficher un projet et ses équipes, si bien que j'
 ## Tests d'acceptation
 1. La page affiche le nom du projet et ses dates de début et de fin.
 1. Elle liste les équipes bloc par bloc.
-1. Chaque équipe (noms, prénoms des membres, créateur de l'équipe en gras).
+1. Chaque équipe liste ses membres avec prénom et nom.
+1. Le créateur de chaque équipe est en gras.
+

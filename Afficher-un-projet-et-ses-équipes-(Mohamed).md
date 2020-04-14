@@ -1,4 +1,7 @@
-En tant que formateur je peux afficher un projet et ses équipes, si bien que la page affiche :
-- le nom du projet,
-- ses dates de début et de fin,
-- la liste des équipes (noms, prénoms des membres, créateur de l'équipe en gras).
+# Afficher un projet et ses équipes
+En tant que formateur je peux afficher un projet et ses équipes, si bien que j'en ai une vue globale et sais qui travaille avec qui.
+
+## Tests d'acceptation
+1. La page affiche le nom du projet et ses dates de début et de fin.
+1. Elle liste les équipes bloc par bloc.
+1. Chaque équipe (noms, prénoms des membres, créateur de l'équipe en gras).

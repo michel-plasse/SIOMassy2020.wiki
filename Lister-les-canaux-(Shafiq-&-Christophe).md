@@ -1,32 +1,35 @@
-lister les canaux
-- affichage du canal + image dans la barre latéral à condition que l'inscription soit validé
-- notification d'un message non lu à coté du non du destinataire
-- affichage en gras du canal sélectionné par l'utilisateur
--
+# Afficher le chat
+En tant que membre, je peux afficher le chat, si bien que je peux le suivre et y participer.
+## Tests d'acceptation
+1. La liste des canaux est affichée à gauche
+1. Le contenu du canal sélectionné est affiché à droite.
 
- - créer icone pièce jointe permettant de 
-d’accéder aux fichiers PDF et image de l'ordinateur
-- sélectionner fichier
-- valider
-- appuyer sur bouton d'envoi
-- valider envoi
-- affichage du fichier dans la fenêtre de dialogue
-- récupération et sauvegarde du fichier.
+### Tests de "Lister les canaux"
+1. La liste des canaux affiche le nom de chacun.
+1. Ils sont triés par ordre alphabétique.
+1. Je peux sélectionner un canal en double cliquant sur son nom.
+1. Si un canal est sélectionné, son nom est mis en exergue, et lui seul l'est.
+1. Si je sélectionne un canal, je deviens connecté à ce canal.
+1. Les membres connectés sur le canal sélectionné (s'il y en a un) sont affichés en détail de ce canal.
+1. Chaque membre affiche ses prénom et nom.
 
-éditer un texte 
+### Tests de "Afficher un canal"
+1. Le contenu du canal liste ses messages.
+1. Chaque message indique l'auteur (prenom/nom), la date et le contenu du message.
+1. Ils sont triés du plus ancien au plus récent.
+1. La liste se met à jour automatiquement toutes les dix secondes [ou autre, à vous de voir].
 
-- être connecté
-- saisi du texte dans la fenêtre d'envoi
-- valider saisie
--affichage du texte saisi dans la fenêtre de dialogue avec nom de l’utilisateur +image + date + heure + éventuel pièce jointe
+### Tests de "Poster un message"
+1. Je peux à tout moment poster un message textuel en l'écrivant.
+1. Je le valide en tapant Ctrl-entrée.
+1. Il apparait alors dans la liste des messages du canal.
 
 
-# Diagramme de sequence 
-## URL Photo : https://github.com/michel-plasse/SIOMassy2020/blob/master/doc/tchat.png
+## Diagramme de sequence 
+![Diagrammes de séquence](https://github.com/michel-plasse/SIOMassy2020/blob/master/doc/tchat.png)
 
-## TEXT diagramme : 
-
-@startuml
+### Texte du diagramme : 
+<pre>@startuml
 participant Navigateur
 participant JavaScript
 participant Vue
@@ -67,4 +70,4 @@ SGBD -> Dao: SELECT * FROM ...
 Model -> Controleur: List<Message> messages = new ArrayList<Message>();
 Controleur -> Vue: message.jsp
 Vue -> Navigateur: List message
-@enduml
+@enduml</pre>

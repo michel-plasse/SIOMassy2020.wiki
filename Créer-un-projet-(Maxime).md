@@ -10,6 +10,7 @@ participant Navigateur
 participant Vue
 
 Navigateur -> Controleur: GET /creerProjet
+
 Controleur -> Controleur: vérifie que la personne est formateur
 Controleur -> Vue: Projet.jsp
 Vue -> Navigateur: formulaire pour créer le projet

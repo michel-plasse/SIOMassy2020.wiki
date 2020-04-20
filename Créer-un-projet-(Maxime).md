@@ -24,4 +24,5 @@ Navigateur -> Controleur: POST /nouveauProjet avec nomFormateur, session, dateDe
 Controleur -> Controleur: vérifie que la session existe \net que le projet n'existe pas deja
 
 Controleur -> Modele: nouveau projet
+
 @enduml

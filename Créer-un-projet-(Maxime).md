@@ -6,7 +6,9 @@ En tant que formateur, je peux créer un projet:
 1. Il apparait aussi dans la liste des projets des stagiaires de la session.
 
 @startuml 
+
 participant Navigateur 
+
 participant Vue 
 
 Navigateur -> Controleur: GET /creerProjet

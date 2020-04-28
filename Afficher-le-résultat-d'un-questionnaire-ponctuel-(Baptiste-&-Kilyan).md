@@ -1,6 +1,6 @@
 Afficher le résultat d'un questionnaire ponctuel
 
-En tant que formateur je peux Afficher le résultat d'un questionnaire ponctuel
+En tant que formateur je peux Afficher le résultat d'un questionnaire
 
 ## TEST D'ACCEPTATION
 

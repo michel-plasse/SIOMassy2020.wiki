@@ -15,6 +15,7 @@ La liste déroulante contient les sessions actuellement en cours.
 Une fois créé, le sondage apparaît dans la liste de mes sondages.
 
 Diagramme de séquence
+
 ![](https://user-images.githubusercontent.com/58818724/80071065-4c253a80-8544-11ea-8f08-e9c70a4de788.png)
 
 Lister mes sondages

@@ -1,6 +1,6 @@
 Afficher le résultat d'un questionnaire ponctuel
-Cette fonctionnalité permet d'avoir un feedback concernant le niveau des élèves, leurs lacunes ..
-En tant que formateur je peux Afficher le résultat d'un questionnaire
+
+En tant que formateur je peux afficher le résultat d'un questionnaire si bien que j'ai un feedback concernant le niveau des élèves, leurs lacunes ...
 
 ## TEST D'ACCEPTATION
 

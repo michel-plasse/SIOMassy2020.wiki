@@ -8,9 +8,9 @@ En tant que professeur je peux Afficher le résultat d'un questionnaire ponctuel
 1. Cliquer sur une ligne renvoie aux résultats du questionnaires : réponses aux questions vraie/fausse.
 
 
-DIAGRAMME DE SEQUENCE : 
+# DIAGRAMME DE SEQUENCE : 
 
-![](https://image.noelshack.com/fichiers/2020/18/2/1588067614-uml.jpg)
+![](http://www.plantuml.com/plantuml/png/NOz12i9034NtEKKkeEwxa8AeEq4fxcERQcGwKpAPtgddwCKSLB1s5PB__azIHYErr3deSvLQUlA69nhaJiP9yMz-JGmm4rTRt0Ll6bpk2ZpkAznGsqhzOBrmJCx847x8qZ1CeqehV0ZQlHCNRDvNe7w3pecZIV2UH7dzZ3r2rZCsExV0YcwEAM734NKQFzO802Nx9l_v0W00)
 
 Texte UML : 
 

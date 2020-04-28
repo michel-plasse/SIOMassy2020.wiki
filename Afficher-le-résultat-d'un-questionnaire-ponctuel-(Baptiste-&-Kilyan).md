@@ -1,0 +1,1 @@
+Afficher le résultat d'un questionnaire ponctuel

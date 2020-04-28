@@ -15,6 +15,8 @@ En tant que formateur je peux afficher le résultat d'un questionnaire si bien q
 
 Texte UML : 
 
+
+<pre>
 @startuml
 participant Navigateur
 participant Vue
@@ -27,5 +29,5 @@ Vue -> Navigateur: En-tête du questionnaire\n+ tableau des résultats
 
 @enduml
 
-
+<pre>
 

@@ -4,7 +4,7 @@ En tant que formateur je peux Afficher le résultat d'un questionnaire ponctuel
 
 ## TEST D'ACCEPTATION
 
-1. La page affiche un tableau pour chaque stagiaires son nom et son prénom, sa date, sa durée, son ID et le nom du questionnaire.
+1. Dans un tableau affiche les résultats date de passage, durée, numéro du questionnaire
 1. Pour chaque stagiaire elle affiche la note, le nom et le prénom de la personne, le début et la fin du passage du questionnaire
 1. Filtrer par critères est possible : Nom, Prénom, Notes, dates, session.
 1. Cliquer sur une ligne affiche le résultat du stagiaire : réponses aux questions vraie/fausse.

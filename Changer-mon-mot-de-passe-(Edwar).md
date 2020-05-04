@@ -35,7 +35,7 @@ Vue -> Navigateur: formulaire\npour saisir email
 
 Navigateur -> Controleur: POST /rappelMdp\navec email
 Controleur -> Controleur: vérifie saisie\ngénère token
-Controleur -> Dao: PersonneDao dao = ...;\ndao.setToken(email, token);\navec date d'expiration
+Controleur -> Dao: PersonneDao dao = ...;\ndao.setJeton(email, token);\navec date d'expiration
 Controleur -> SMTP: envoi mail avec lien vers\n/changerMdp?token=...
 
 == Changer le mot de passe suite au mail reçu ==

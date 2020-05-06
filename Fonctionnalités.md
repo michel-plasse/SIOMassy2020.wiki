@@ -22,7 +22,7 @@
       <td>Membre</td>
       <td>S'enregistrer</td>
       <td>M (envoi de email)</td>
-      <td>Kenzy Réda</td>
+      <td>Réda</td>
     </tr>
     <tr>
       <td></td>
@@ -128,7 +128,7 @@
       <td>Formateur</td>
       <td>Lister mes évaluations</td>
       <td>F</td>
-      <td>Réda</td>
+      <td>Réda & Kenzy</td>
     </tr>
     <tr>
       <td></td>

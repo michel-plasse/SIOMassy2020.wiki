@@ -14,7 +14,7 @@ Une fois créé, le sondage apparaît dans la liste de mes sondages.
 
 ## Diagramme de séquence
 
-![](https://user-images.githubusercontent.com/58818724/80071065-4c253a80-8544-11ea-8f08-e9c70a4de788.png)
+https://github.com/eskander-gtari/tripcost-backend/commit/bf8436c3ea79d719dbd3db909cc03cf693d3bdda#commitcomment-38686090
 
 # Lister mes sondages
 

@@ -10,10 +10,6 @@ La date butoir est postérieure à l'instant présent.
 
 Je peux ajouter un membre à sonder par suggestion de saisie sur son prénom ou son nom.
 
-Je peux ajouter tous les membres d'une session de formation, à choisir dans une liste déroulante.
-
-La liste déroulante contient les sessions actuellement en cours.
-
 Une fois créé, le sondage apparaît dans la liste de mes sondages.
 
 ## Diagramme de séquence

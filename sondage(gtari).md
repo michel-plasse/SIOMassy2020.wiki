@@ -32,7 +32,7 @@ La liste est triée du plus récent sondage au plus ancien.
 
 ## Diagramme de séquence
 
-![](https://user-images.githubusercontent.com/58818724/80435815-d4695e00-88fd-11ea-9a7f-ecc79edb83ab.png)
+![lister sondages](https://user-images.githubusercontent.com/58818724/81151302-26a32280-8f81-11ea-873a-f9c651319b10.png)
 
 # Répondre à un sondage
 

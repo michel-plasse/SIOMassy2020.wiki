@@ -26,10 +26,10 @@ En tant que membre, je peux afficher le chat, si bien que je peux le suivre et y
 
 
 ## Diagramme de sequence 
-![Diagrammes de séquence](https://github.com/michel-plasse/SIOMassy2020/blob/master/doc/tchat.png)
+![Diagrammes de séquence](https://github.com/michel-plasse/SIOMassy2020/blob/master/doc/diagramme%20sequence%20chat.png)
 
 ### Texte du diagramme : 
-<pre>@startuml
+@startuml
 participant Navigateur
 participant JavaScript
 participant Vue
@@ -45,10 +45,10 @@ Navigateur -> JavaScript: clic sur un canal
 JavaScript -> Navigateur: setCanal()
 JavaScript -> Controleur: GET /canal?idCanal=...
 Controleur -> Controleur: vérifie idCanal est correct
-Controleur -> Dao: CanalDao dao = ...;List<Message> messages =\ndao.getMessages(idCanal);
+Controleur -> Dao: CanalDao dao = ...;List messages =\ndao.getMessages(idCanal);
 Controleur -> Vue: canal.jsp
-Vue -> JavaScript: JSON
-JavaScript -> Navigateur: rend le JSON
+Vue -> JavaScript: HTML qui ira\ndans le div de droite
+JavaScript -> Navigateur: affiche ce HTML
 
 == Créer un canal ===
 Navigateur -> Controleur: GET /creerCanal
@@ -70,4 +70,4 @@ SGBD -> Dao: SELECT * FROM ...
 Model -> Controleur: List<Message> messages = new ArrayList<Message>();
 Controleur -> Vue: message.jsp
 Vue -> Navigateur: List message
-@enduml</pre>
+@enduml

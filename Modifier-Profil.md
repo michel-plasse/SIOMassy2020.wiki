@@ -3,7 +3,7 @@ Pré-requis :
 Être connecté.
 L’utilisateur ne peut modifier que les informations qui le concernent (la mise à jour des informations relatives à « est-Formateur », ou « est-Administratif » seront traités dans une autre fonctionnalité.
 
-Fonctionnalités attendues :
+**TESTS D'ACCEPTATION **:
 1)	Lorsque je clique sur le choix « Modifier profil » sur le menu disponible à l’internaute, l’écran « Modifier Profil » s’affiche.
 
 2)	Le formulaire affiche les informations présentes sur mon profil

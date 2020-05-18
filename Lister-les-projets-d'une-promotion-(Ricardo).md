@@ -18,3 +18,4 @@ Controleur -> Vue: projets.jsp
 Vue -> Navigateur: détail des projets
 @enduml
 
+![](file:///C:/Users/ricar/OneDrive/Bureau/listerProjets.png)

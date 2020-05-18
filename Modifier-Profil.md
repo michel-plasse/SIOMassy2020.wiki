@@ -1,4 +1,4 @@
-# **TESTS D'ACCEPTATION **:
+# **Tests d'acceptation **:
 Pré-requis : 
 Être connecté.
 L’utilisateur ne peut modifier que les informations qui le concernent (la mise à jour des informations relatives à « est-Formateur », ou « est-Administratif » seront traités dans une autre fonctionnalité.

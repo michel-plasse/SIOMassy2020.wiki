@@ -26,8 +26,6 @@ La liste affiche pour chaque sondage la question, la date, le nombre de réponse
 
 La moyenne est calculée sur le nombre de réponses exprimées.
 
-Pour les sondages oui/non, elle affiche la proportion de oui et de non.
-
 La liste est triée du plus récent sondage au plus ancien.
 
 ## Diagramme de séquence
@@ -47,8 +45,6 @@ L'instant présent doit être antérieur à la date butoir du sondage.
 La question du sondage est affichée.
 
 Je dois saisir une note entre 0 et le maximum prévu par le sondage.
-
-Si le maximum est 1, le sondage me donne le choix entre non (0) et oui (1).
 
 L'instant où je valide ma réponse est enregistré automatiquement.
 

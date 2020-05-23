@@ -4,7 +4,7 @@ En tant que membre, je peux créer un* sondage, si bien que je peux faire le poi
 
 ## Tests d'acceptation
 
-Je dois saisir l'objet du sondage (question posée), la note de 1 à 5, la date butoir pour la réponse, et la liste des membres à sonder.
+Je dois saisir l'objet du sondage (question posée), la note maximale, la date butoir pour la réponse, et la liste des membres à sonder.
 
 La date butoir est postérieure à l'instant présent.
 

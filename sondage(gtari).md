@@ -18,11 +18,13 @@ Une fois créé, le sondage apparaît dans la liste de mes sondages.
 
 # Lister mes sondages
 
-En tant que membre, je peux lister mes sondages, si bien que j'ai une sorte de tableau de bord.
+En tant que membre, je peux lister soit mes sondages crées soit mes sondages affectés, si bien que j'ai une sorte de tableau de bord.
 
 ## Tests d'acceptation
 
-La liste affiche pour chaque sondage la question, la date, le nombre de réponses, le nombre de réponse attendues, et le résultat moyen.
+La liste de sondages crées affiche pour chaque sondage la question, la date butoir, le nombre de réponses, le nombre de réponse attendues, et le résultat moyen.
+
+La liste de sondages affectés affiche pour chaque sondage le nom du créateur, la question, la date butoir et la note à saisir.
 
 La moyenne est calculée sur le nombre de réponses exprimées.
 

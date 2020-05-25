@@ -1,6 +1,6 @@
 # Créer un sondage (Eskander)
 
-En tant que membre, je peux créer un* sondage, si bien que je peux faire le point sur une situation.
+En tant que membre, je peux créer un sondage, si bien que je peux faire le point sur une situation.
 
 ## Tests d'acceptation
 

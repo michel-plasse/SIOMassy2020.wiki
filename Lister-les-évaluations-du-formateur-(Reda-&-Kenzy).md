@@ -23,3 +23,5 @@ Vue -> Navigateur: Liste des évaluations
 @enduml
 
 ## Diagramme de séquence :
+
+![](https://www.plantuml.com/plantuml/png/NL4nRW8n4EpzYkc00j8V124IG942LPGgZOKNvCZObjT6uZUKy8xxM0m1V5oryixip6WCY0b76MBQ6U7pr6ljfOrOoRtUoaWfFAs_4psztvoDmPasRUbKVJ8aH951VznWLrZCll12UscIZDfP5WLiKqDzNYTFWM0wMa4bR5pO_QlMHroD0rI69PYOizom9NSBL06VckDezl0Tev41h_Yn1NkNRh2bM1RJm_nktFKNw4DrUxsXQ9dbaYgOx4Fbb0U_x24oT66KMgfh8Chf6VMvKOUOa5NvL_u0)

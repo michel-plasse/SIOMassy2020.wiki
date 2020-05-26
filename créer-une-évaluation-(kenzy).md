@@ -2,7 +2,7 @@ En tant que formateur je peux créer une évaluation si bien que je remplisse le
 
 
 # TEST D'ACCEPTATION
-1. La page affiche un formulaire qui permet de choisir les modules, les sessions et la date et de remplir l'heure de l'évaluation.
+1. La page affiche un formulaire qui permet de choisir les modules, les sessions et la date et l'heure de l'évaluation.
 2. Cliquer sur valider. 
 3. Si les champs sont corrects l'évaluation est créé et le formateur est redirigé vers la liste des évaluations
 

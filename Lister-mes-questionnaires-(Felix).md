@@ -50,7 +50,6 @@ En tant que stagiaire, je peux lister mes questionnaires, si bien que je peux vo
 1. dans les deux blocs, par défaut, les éléments sont triés par date, du plus récent au plus ancien.
 
 ### Diagramme de séquence
-(je te laisse le soin de l'écrire)
 
 ## Implémentation
 La couche JavaScript envoie un appel vers le contrôleur via Ajax. Nous pouvons utiliser jQuery pour cela.

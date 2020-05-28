@@ -50,6 +50,6 @@ En tant que stagiaire, je peux lister mes questionnaires, si bien que je peux vo
 1. dans les deux blocs, par défaut, les éléments sont triés par date, du plus récent au plus ancien.
 
 ### Diagramme de séquence
-
+![](https://github.com/michel-plasse/SIOMassy2020/blob/SIOMassy_fb/doc/diagrame%20de%20sequence%20questionnaireStagiaire.png)
 ## Implémentation
 La couche JavaScript envoie un appel vers le contrôleur via Ajax. Nous pouvons utiliser jQuery pour cela.

@@ -61,10 +61,6 @@ Vue -> Navigateur: Message d'inscription \nréussie
 
 
 
-********************************Commentaire Mr Plasse***********************
-
-se: Réda et Kenzy, s'enregistrer est bizarre, ça mélange s'enregistrer et renouveler son mot de passe. Mettez la conception après, avec le diagramme de séquence. "En tant qu'utilisateur, je peux m'enregistrer, si bien que je pourrai accéder aux services de l'application". Tests d'acceptation : "je dois saisir etc." est le 1er. Il y manque le mot de passe confirmé (on demande toujours de le saisir 2 fois). Pour le 4e (si elle est invalide ...), que veut dire "invalide" ? Donnez les contraintes sur le mot de passe (renvoyez simplement à celle sur "renouveler mon mot de passe", mais tenez-en compte dans votre code.
-Au passage, nous voyons là que des fonctionnalités ont parfois des éléments en commun. En l'occurrence, les règles qui font qu'un mot de passe est valable devraient être mises en commun. Où ? On peut ajouter une méthode "boolean estValide()" dans la classe Personne, et vos deux codes (inscription + changement de mot de passe) y feront appel.
 
 
 
